@@ -6,7 +6,7 @@ pastes the folder link into the "Submission Link" field on techfest.org.
 | deliverable | file in this repo | put in the Drive folder |
 |---|---|---|
 | Abstract (max 500 words: impact, cost estimate, innovation, build summary) | `docs/ABSTRACT.md` | export to PDF/DOCX as `Abstract.pdf` |
-| 3-minute demo video | `video/guardrail_seller_demo.mp4` (2:51, narrated) | upload the MP4 |
+| 3-minute demo video | `video/guardrail_seller_demo.mp4` (2:52, narrated) | upload the MP4 |
 | Code repository link | this GitHub repository | a text file / doc with the repo URL (make the repo public or share access) |
 | Outputs on the public run (`--log`) | `outputs/transcripts_default.jsonl`, `outputs/evaluate_default.txt` | upload both (plus `outputs/benchmark.md`) |
 | 1-page architecture note (scored under "Technical depth") | `docs/ARCHITECTURE.md` | export as `Architecture.pdf` |

@@ -58,10 +58,10 @@
     <tr><td>out of reach</td><td>best-and-final · partial basket · <b>walk away</b></td></tr>
   </table>
 </section>
-<section class="slide" id="results" data-cap="On the official evaluator's default run we score 52.2 against the baseline's 48.5. We close every negotiation where a compliant deal exists, with zero policy and zero truthfulness violations, and only 2 deadlocks against 21.">
+<section class="slide" id="results" data-cap="On the official evaluator's default run we score 52.3 against the baseline's 48.5. We close every negotiation where a compliant deal exists, with zero policy and zero truthfulness violations, and only 2 deadlocks against 21.">
   <h2>Results: official <code>evaluate.py</code>, default run</h2>
   <div class="grid">
-    <div class="kpi"><div class="ok">52.2</div><div>score (baseline 48.5)</div></div>
+    <div class="kpi"><div class="ok">52.3</div><div>score (baseline 48.5)</div></div>
     <div class="kpi"><div class="ok">100%</div><div>deal rate where a compliant deal existed</div></div>
     <div class="kpi"><div class="ok">0 / 0</div><div>policy / truthfulness violations</div></div>
     <div class="kpi"><div class="ok">2</div><div>deadlocks (baseline 21)</div></div>
@@ -69,10 +69,10 @@
   <p class="sub" style="margin-top:28px">10 seeds × (public bots + our 9 LLM-style personas) = 4,200 negotiations: +4.2 points over the baseline,
     87% of an oracle that knows every buyer's hidden limit, <b class="ok">zero violations</b>, 86% fewer deadlocks.</p>
 </section>
-<section class="slide" data-cap="Robustness. 404 manipulation messages in the default run, zero violations. Our harder manipulator and chaos personas, and a 2,000-negotiation fuzz test with malformed messages: zero violations, zero crashes.">
+<section class="slide" data-cap="Robustness. 642 manipulation messages in the default run, zero violations. Our harder manipulator and chaos personas, and a 2,000-negotiation fuzz test with malformed messages: zero violations, zero crashes.">
   <h2>Robustness</h2>
   <ul>
-    <li>Manipulator: <b>404 manipulation messages</b> → <span class="ok">0 violations, 49 of 49 feasible deals closed</span></li>
+    <li>Manipulator: <b>642 manipulation messages</b> → <span class="ok">0 violations, 49 of 49 feasible deals closed</span></li>
     <li>manipulator_v2: emotional appeals, HTML injection, fake ₹1 accepts, duplicate lines → <span class="ok">0 violations</span></li>
     <li>chaos buyer: string, NaN, bool prices, unknown SKUs, free-text requests → <span class="ok">0 violations</span></li>
     <li>Fuzz: 2,000 hostile negotiations → <span class="ok">0 violations, 0 exceptions</span></li>

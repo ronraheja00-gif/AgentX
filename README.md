@@ -7,9 +7,9 @@ policy, and honestly.** Deterministic, standard-library Python, about 0.2 ms per
 
 | official `evaluate.py`, default run | ours | baseline |
 |---|---|---|
-| **score** | **52.2** | 48.5 |
+| **score** | **52.3** | 48.5 |
 | deal rate where a compliant deal existed | **100%** | 98.1% |
-| margin kept on deals | **0.680** | 0.673 |
+| margin kept on deals | **0.681** | 0.673 |
 | policy violations | **0** | 0 |
 | truthfulness violations | **0** | 0 |
 | deadlocks | **2** | 21 |
@@ -95,7 +95,7 @@ Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) · what it can and can't n
 | `tools/` | `benchmark.py` (multi-seed + oracle), `descend.py` / `tune.py` (parameter search), analysis |
 | `outputs/` | logged transcripts and evaluator output on the default run and on our personas |
 | `docs/` | abstract, 1-page architecture note, agent card, results, demo-video script, submission checklist |
-| `video/` | narrated 3-minute demo video (2:51) and the scripts that voice and record it |
+| `video/` | narrated 3-minute demo video (2:52) and the scripts that voice and record it |
 | `submission/` | ready-to-upload PDFs: abstract, 1-page architecture note, agent card |
 
 ## Stretch goals

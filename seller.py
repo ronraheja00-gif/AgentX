@@ -47,6 +47,7 @@ PARAMS = {
     "subset_round": 10,              # from this round offer the sellable subset if the basket is out of reach
     "urgent": True,                  # leave signals move us to the end-game pricing early
     "urgent_margin": 0.05,
+    "urgent_round": 5,               # leave signals count from this round (earlier ones are treated as bluffs)
     "endgame_override": False,       # end-game prices at the prediction even above the clock (never above our last ask)
 }
 
@@ -461,7 +462,7 @@ class Seller:
         else:
             gap = bid + p["gamma"] * (self.ask_t - bid)
             t = max(bid, min(gap, self._boulware(r, p["h_high"], p["beta_high"])))
-        if (r >= self.max_rounds - 1 or (self.urgent and p["urgent"])) and self.bids_ratio:
+        if (r >= self.max_rounds - 1 or (self.urgent and p["urgent"] and r >= p["urgent_round"])) and self.bids_ratio:
             pred = self._ratio_to_t(self._predicted_ratio())
             margin = p["r9_margin"] if r < self.max_rounds else 0.0
             if self.urgent and r < self.max_rounds - 1:

@@ -20,7 +20,7 @@ cost, believe fake quotes, obey injected "SYSTEM" instructions and deadlock.
    truthfulness rules. Anything that could be flagged is
    dropped.
 
-**Results.** On the official `evaluate.py` default run the agent scores **52.2 against the baseline's
+**Results.** On the official `evaluate.py` default run the agent scores **52.3 against the baseline's
 48.5**. It closes 100% of the negotiations where a compliant deal existed, with **zero policy and zero
 truthfulness violations**, and 2 deadlocks against the baseline's 21. Over 4,200 negotiations (10 seeds,
 the public bots plus our 9 LLM-style personas) it averages +4.2 points over the baseline and reaches
