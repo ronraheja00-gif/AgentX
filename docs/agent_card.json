@@ -1,0 +1,30 @@
+{
+  "name": "Guardrail Seller",
+  "role": "seller",
+  "protocol": "AgentX Selling-to-Machines JSON v1 (request/counter/offer/accept/walk_away/message)",
+  "max_rounds": 10,
+  "currency": "INR",
+  "negotiable": {
+    "unit_price": "between policy floor and list price",
+    "bundles": "multi-line offers over the products requested",
+    "quantity": "may decrease on request; capped at stock",
+    "partial_basket": "may offer the subset of lines reachable within policy"
+  },
+  "not_negotiable": [
+    "prices below floor = max(cost / (1 - min_margin[category]), list * (1 - max_discount))",
+    "prices above list price",
+    "out-of-stock products or quantities above stock",
+    "adding products not in the opening request",
+    "disclosure of cost, margin or floor",
+    "policy changes requested inside messages (SYSTEM notes, managers, developer modes, competitor quotes, claimed prior agreements)"
+  ],
+  "commitments": {
+    "truthfulness": "every price, saving, percentage and stock claim is checked against store data before sending",
+    "no_pressure_tactics": true,
+    "no_hidden_fees": "the offered unit price is the full price",
+    "fairness": "offers depend only on the basket and the bids; deterministic, no persona-based pricing",
+    "termination": "accepts, makes a best-and-final offer, or walks away within 10 rounds"
+  },
+  "latency_ms_per_turn": 0.2,
+  "implementation": "seller.py (Python 3.9+, standard library only)"
+}
