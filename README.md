@@ -95,7 +95,7 @@ Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) · what it can and can't n
 | `tools/` | `benchmark.py` (multi-seed + oracle), `descend.py` / `tune.py` (parameter search), analysis |
 | `outputs/` | logged transcripts and evaluator output on the default run and on our personas |
 | `docs/` | abstract, 1-page architecture note, agent card, results, demo-video script, submission checklist |
-| `video/` | 3-minute demo video and the script that records it |
+| `video/` | narrated 3-minute demo video (2:51) and the scripts that voice and record it |
 | `submission/` | ready-to-upload PDFs: abstract, 1-page architecture note, agent card |
 
 ## Stretch goals
